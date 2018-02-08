@@ -46,3 +46,7 @@ DJANGO :
 
 - pandas / doc : 
 - Chris Albon : 
+
+## Dashboard
+
+# Dash by plotly
