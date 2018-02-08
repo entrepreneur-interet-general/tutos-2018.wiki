@@ -1,5 +1,3 @@
-# JavaScript
-
 ## Style guide
  - https://github.com/airbnb/javascript
  - https://www.sitepoint.com/shorthand-javascript-techniques/
