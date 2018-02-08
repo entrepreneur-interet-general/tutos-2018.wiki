@@ -42,6 +42,10 @@ Graphs -> http://js.cytoscape.org
 
 ## Chart.js
 
+## Highcharts.js
+
+A été utilisé pour data.afd.fr. Hyper simple à prendre en main 
+
 # Cartographie 
 
 ## Leaflet.js
