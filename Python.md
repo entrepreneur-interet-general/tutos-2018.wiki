@@ -1,10 +1,28 @@
 # General
 
-# Scientific
+## Pour installer
 
-# Machine Learing
+### Anaconda
+
+Permet d'installer de nombreux packages utiles et gérer facilement les variables d'environnements sous windows
+
+
+# Scientifique
+
+- Pandas (notamment pour les times series)
+
+# Machine Learning
+
+## Scikit-learn
+
+La référence ?
 
 # Deep Learning
+
+## Keras
+
+sert d'API entre python et un back comme Theano, Tensorflow, CNTK etc...
+La version 2 est excellente pour commencer le deep learning.
 
 ## Tensorflow
 
