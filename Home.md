@@ -3,6 +3,6 @@ Share tutorials by language
 - [[BDD]]
 - [[Javascript]]
 - [[Python]]
-- [[Tools]]
+- [[Tools]] (Terminal tools, mapping, scrapping etc.)
 
 Here is the upstream [pad](https://bimestriel.framapad.org/p/tutoseig2018).
