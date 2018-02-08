@@ -7,3 +7,15 @@ http://vict0rsch.github.io/2018/01/30/mac-terminal-shell-power-user/
 https://www.apify.com/ (free plan)
 https://phantombuster.com/
 https://api.jquery.com/category/selectors/
+
+# Cartographie
+OpenStreetMap :
+- https://wiki.openstreetmap.org/wiki/Video_tutorials
+- exports depuis OSM : http://www.openstreetmap.org/export#map=12/47.2157/-1.5175 
+
+TOPOJSON et affilés : 
+- mapshaper / lire, simplifier, exporter des fichiers carto (shapefile, geojson, topojson) : http://mapshaper.org/
+
+Leaflet / Mapbox
+- utilitaires : http://tools.geofabrik.de/ 
+
