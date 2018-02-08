@@ -37,8 +37,19 @@ Graphs -> http://js.cytoscape.org
 - CJ Gammon : https://www.youtube.com/watch?v=ABV1mK1CGOY 
 - #snippets : galerie d'exemples : https://threejs.org/examples/ 
 
-##Famous :
+## Famous :
 - https://famous.org/learn/
 
-##Chart.js
+## Chart.js
 
+# Cartographie 
+
+## Leaflet.js
+
+- les +: très simple, libre, utile pour faire des premiers tests, totalement configurable
+- les -: vite limité
+
+## MapboxGL
+
+Permet de faire beaucoup plus de choses que leafletm notamment via un service de fond de cartes.
+Gratuit jusqu'à une certaine utilisation.
