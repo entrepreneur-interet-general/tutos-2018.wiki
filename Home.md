@@ -4,3 +4,5 @@ Share tutorials by language
 - [[Javascript]]
 - [[Python]]
 - [[Tools]]
+
+Here is the upstream [pad](https://bimestriel.framapad.org/p/tutoseig2018).
