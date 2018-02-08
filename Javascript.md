@@ -20,8 +20,8 @@ https://github.com/Urigo/awesome-meteor (liste de ressources)
 underscoreJS http://underscorejs.org/ (pre-written functions) #librairie
 
 # Style guide
- https://github.com/airbnb/javascript
- https://www.sitepoint.com/shorthand-javascript-techniques/
+ - https://github.com/airbnb/javascript
+ - https://www.sitepoint.com/shorthand-javascript-techniques/
 
 # DATAVIZ
 
