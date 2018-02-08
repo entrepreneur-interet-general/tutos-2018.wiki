@@ -1,5 +1,0 @@
-# General
-
-# React
-
-# Vue
