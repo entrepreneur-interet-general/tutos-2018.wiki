@@ -22,3 +22,6 @@ Leaflet / Mapbox
 
 Tile38
 - http://tile38.com/documentation/
+
+OpenMapTiles
+- https://openmaptiles.org/docs/
