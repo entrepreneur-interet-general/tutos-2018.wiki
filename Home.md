@@ -1,4 +1,4 @@
-Share tutorials by language
+Share tutorials by languages
 
 - [[BDD]]
 - [[Javascript]]
