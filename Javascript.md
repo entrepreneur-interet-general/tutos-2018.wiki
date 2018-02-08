@@ -64,3 +64,9 @@ Gratuit jusqu'à une certaine utilisation.
 
 ### OpenLayers 4
 - https://openlayers.org/ : Le must have de la cartographie, utilisé par l'IGN, le SHOM, etc
+
+### Turf.js
+- http://turfjs.org/ : Librairie GIS (distance, slice, etc)
+
+### Proj4js
+- http://proj4js.org/ : Transformation/Projections
