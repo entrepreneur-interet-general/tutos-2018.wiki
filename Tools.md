@@ -1,18 +1,24 @@
-## Terminal
+# Terminal
 
-### ZSH 
+## ZSH 
 - Set up zsh + plugins -> http://vict0rsch.github.io/2018/01/30/mac-terminal-shell-power-user/
 (fait par victor, hésitez pas à commenter/critiquer)
+  - Micro -> édition de texte dans le terminal
+  - Couleurs iTerm
+  - Autocomplétion, navigation rapide dans le file system etc
 
-### Scrapping
-- https://www.apify.com/ (free plan)
-- https://phantombuster.com/
-- https://api.jquery.com/category/selectors/
+
+
 
 ## Edition de code
 
 ### Visual Studio Code 
 - Par microsoft mais totalement open source, très léger et configurable
+
+# Scrapping
+- https://www.apify.com/ (free plan)
+- https://phantombuster.com/
+- https://api.jquery.com/category/selectors/
 
 # Cartographie
 
