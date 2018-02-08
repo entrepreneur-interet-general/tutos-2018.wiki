@@ -9,6 +9,12 @@ https://www.apify.com/ (free plan)
 https://phantombuster.com/
 https://api.jquery.com/category/selectors/
 
+# Edition de code
+
+## Visual Studio Code 
+
+Par microsoft mais totalement open source, très léger et configurable
+
 # Cartographie
 OpenStreetMap :
 - https://wiki.openstreetmap.org/wiki/Video_tutorials
