@@ -6,6 +6,9 @@
 
 Permet d'installer de nombreux packages utiles et gérer facilement les variables d'environnements sous windows
 
+## Scrapping
+
+Beautifulsoup4 
 
 # Scientifique
 
