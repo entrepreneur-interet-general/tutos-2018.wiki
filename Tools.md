@@ -1,7 +1,8 @@
 # Terminal
 ## ZSH 
 
-http://vict0rsch.github.io/2018/01/30/mac-terminal-shell-power-user/
+Set up zsh + plugins -> http://vict0rsch.github.io/2018/01/30/mac-terminal-shell-power-user/
+(fait par victor, hésitez pas à commenter/critiquer)
 
 # Scrapping
 https://www.apify.com/ (free plan)
