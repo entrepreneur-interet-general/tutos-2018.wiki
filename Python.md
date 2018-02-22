@@ -10,6 +10,10 @@ Permet d'installer de nombreux packages utiles et gérer facilement les variable
 
 Beautifulsoup4 
 
+## Package `pip`
+
+How to -> [[https://python-packaging.readthedocs.io/en/latest/index.html]]
+
 # Scientifique
 
 - Pandas (notamment pour les times series)
