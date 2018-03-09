@@ -2,6 +2,8 @@
  - https://github.com/airbnb/javascript
  - https://www.sitepoint.com/shorthand-javascript-techniques/
 
+-----
+
 ## Framework
 
 ### VueJS 
@@ -28,6 +30,8 @@
 ### Underscore
 - http://underscorejs.org/ (pre-written functions)
 
+-----
+
 ## DATAVIZ
 
 ### Cytoscape
@@ -53,7 +57,8 @@
 ### Highcharts.js
 - https://www.highcharts.com/ (A été utilisé pour data.afd.fr. Hyper simple à prendre en main)
 
-# Cartographie 
+-----
+## Cartographie 
 
 ### Leaflet.js
 - les + : très simple, libre, utile pour faire des premiers tests, totalement configurable
