@@ -63,3 +63,26 @@
     - 2016: https://www.youtube.com/channel/UCPsUUDUlcTJuP-fRa7z85aQ
 - RecSys: https://www.youtube.com/channel/UC2nEn-yNA1BtdDNWziphPGA
 - NIPS: https://nips.cc/Conferences/2017/Videos
+
+-------
+
+# Awesome lists
+
+Open Source projects :
+- https://medium.com/@likid.geimfari/the-list-of-interesting-open-source-projects-2daaa2153f7c
+
+Geospatial :
+- https://github.com/sacridini/Awesome-Geospatial
+
+Postgresql :
+- https://github.com/dhamaniasad/awesome-postgres
+
+Hacking :
+- https://github.com/vitalysim/Awesome-Hacking-Resources
+- https://github.com/briatte/awesome-network-analysis
+
+Transit :
+- https://github.com/CUTR-at-USF/awesome-transit
+
+DL :
+- https://github.com/ChristosChristofidis/awesome-deep-learning
