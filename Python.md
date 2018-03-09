@@ -9,6 +9,8 @@
 ## Scrapping
 
 - Beautifulsoup4 
+- Selenium
+- Scrapy : 
 
 ## Package `pip`
 
@@ -18,23 +20,27 @@
 
 - Pandas (notamment pour les times series)
 
+
+
 # Machine Learning
 
 ## Scikit-learn
 
 - La référence ?
 
+
+
 # Deep Learning
 
 ## Keras
 
-sert d'API entre python et un back comme Theano, Tensorflow, CNTK etc...
-La version 2 est excellente pour commencer le deep learning.
+- sert d'API entre python et un back comme Theano, Tensorflow, CNTK etc... La version 2 est excellente pour commencer le deep learning.
 
 ## Tensorflow
 
 
 # Web
+
 ## BACKEND
 
 ### FLASK : 
@@ -51,11 +57,11 @@ La version 2 est excellente pour commencer le deep learning.
 ### DJANGO : 
 - 
 
-## UTILITAIRES
+# UTILITAIRES
 
-### jupyter : 
+## jupyter : 
 
-### pandas / doc : 
+## pandas / doc : 
 - Chris Albon (pandas mais pas que) : https://chrisalbon.com/
 - http://www.dataschool.io/best-python-pandas-resources/ 
 
