@@ -6,9 +6,6 @@
   - Couleurs iTerm
   - Autocomplétion, navigation rapide dans le file system etc
 
-
-
-
 ## Edition de code
 
 ### Visual Studio Code 
@@ -18,11 +15,13 @@
 
 - édition de texte dans le terminal, support de la souris pour sélectionner etc. raccourcis usuels ctrl+a c b z v etc.
 
+-----
 # Scrapping
 - https://www.apify.com/ (free plan)
 - https://phantombuster.com/
 - https://api.jquery.com/category/selectors/
 
+------
 # Cartographie
 
 ### OpenStreetMap
@@ -42,3 +41,25 @@
 
 ### OpenMapTiles
 - https://openmaptiles.org/ : équivalent de mapbox en open-source (serveur de tuiles vectorielles, compatible Mapbox GL style specification).
+
+------
+# CHEAT SHEETS 
+
+- markdown : https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet 
+- Flask (PrettyPrinted) : https://s3.us-east-2.amazonaws.com/prettyprinted/flask_cheatsheet.pdf 
+- Flask : http://www.idiotinside.com/uploads/2015/02/flask-cheat-sheet.pdf 
+- Flask : https://www.cheatography.com/amicheletti/cheat-sheets/python-flask/ 
+- pandas : https://drive.google.com/file/d/0ByIrJAE4KMTtTUtiVExiUGVkRkE/view 
+
+-----
+# CONFS
+- dotSwift / dotSecurity / dotScale / dotAI / dotGo / dotCSS / dotJS : https://www.dotconferences.com/talks
+- CCC: https://media.ccc.de/
+- FOSDEM:  https://fosdem.org/2018/schedule/ (vous choisissez une room, puis un talk et il y a la video)
+- Pydata: https://www.youtube.com/user/PyDataTV/videos
+- Pycon FR: http://pyvideo.org/events/pycon-fr-2017.html
+- KDD:
+    - 2017: https://www.youtube.com/channel/UC_sfvZvvPUbOQhDs_cqlx_A/featured
+    - 2016: https://www.youtube.com/channel/UCPsUUDUlcTJuP-fRa7z85aQ
+- RecSys: https://www.youtube.com/channel/UC2nEn-yNA1BtdDNWziphPGA
+- NIPS: https://nips.cc/Conferences/2017/Videos
