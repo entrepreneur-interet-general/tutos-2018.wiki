@@ -1,4 +1,4 @@
-# General
+# GENERAL
 
 ## Pour installer
 
@@ -21,16 +21,18 @@
 - Pandas (notamment pour les times series)
 
 
+------
 
-# Machine Learning
+# MACHINE LEARNING
 
 ## Scikit-learn
 
 - La référence ?
 
 
+-----
 
-# Deep Learning
+# DEEP LEARNING
 
 ## Keras
 
@@ -39,7 +41,8 @@
 ## Tensorflow
 
 
-# Web
+------
+# WEB
 
 ## BACKEND
 
@@ -57,6 +60,8 @@
 ### DJANGO : 
 - 
 
+------
+
 # UTILITAIRES
 
 ## jupyter : 
@@ -66,5 +71,7 @@
 - http://www.dataschool.io/best-python-pandas-resources/ 
 
 ## Dashboard
+
+-----
 
 # Dash by plotly
