@@ -4,15 +4,15 @@
 
 ### Anaconda
 
-Permet d'installer de nombreux packages utiles et gérer facilement les variables d'environnements sous windows
+- Permet d'installer de nombreux packages utiles et gérer facilement les variables d'environnements sous windows
 
 ## Scrapping
 
-Beautifulsoup4 
+- Beautifulsoup4 
 
 ## Package `pip`
 
-How to -> [[https://python-packaging.readthedocs.io/en/latest/index.html]]
+- How to -> [[https://python-packaging.readthedocs.io/en/latest/index.html]]
 
 # Scientifique
 
@@ -22,7 +22,7 @@ How to -> [[https://python-packaging.readthedocs.io/en/latest/index.html]]
 
 ## Scikit-learn
 
-La référence ?
+- La référence ?
 
 # Deep Learning
 
@@ -37,19 +37,27 @@ La version 2 est excellente pour commencer le deep learning.
 # Web
 ## BACKEND
 
-FLASK : 
+### FLASK : 
+
 - prettyprinted / channel general : https://www.youtube.com/channel/UC-QDfvrRIDB6F0bIO4I4HkQ/videos ou https://prettyprinted.com/
 - prettyprinted / API RESTPLUS : https://www.youtube.com/watch?v=yh-28ksEXwY 
 - https://flask-restplus.readthedocs.io/en/stable/example.html
+- prettyprinted / channel general : https://www.youtube.com/channel/UC-QDfvrRIDB6F0bIO4I4HkQ/videos ou https://prettyprinted.com/
+- prettyprinted / API RESTPLUS : https://www.youtube.com/watch?v=yh-28ksEXwY 
+- FLASK RESTPLUS : https://flask-restplus.readthedocs.io/en/stable/example.html
+- prettyprinted / JWT (Json Web Tokens) :  
+- prettyprinted / Flask-Login : https://www.youtube.com/watch?v=2dEM-s3mRLE 
 
-DJANGO : 
+### DJANGO : 
 - 
 
-- UTILITAIRES
-- jupyter : 
+## UTILITAIRES
 
-- pandas / doc : 
-- Chris Albon : 
+### jupyter : 
+
+### pandas / doc : 
+- Chris Albon (pandas mais pas que) : https://chrisalbon.com/
+- http://www.dataschool.io/best-python-pandas-resources/ 
 
 ## Dashboard
 
