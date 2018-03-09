@@ -8,3 +8,6 @@ Share tutorials by languages
 Here is the upstream [pad](https://bimestriel.framapad.org/p/tutoseig2018).
 
 Tutos for tout -> [[https://learnxinyminutes.com]]
+
+-----
+archive pad [here](https://bimestriel.framapad.org/p/tutoseig2018)
