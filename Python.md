@@ -83,6 +83,7 @@
 - matplotlib
 - seaborn
 - geoplotlib
+- folium (en complément de leaflet) : https://folium.readthedocs.io/en/latest/
 
 -----
 
