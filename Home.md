@@ -1,11 +1,11 @@
 Share tutorials by languages
 
-- [[BDD]]
+- [[BDD]] : postgres, mongodb, mysql, elastic search, ...
 - [[Javascript]]
-- [[Python]]
+- [[Python]] 
 - [[PHP]]
-- [[Admin Sys]]
-- [[Tools]] (Terminal tools, mapping, scrapping etc.)
+- [[Admin Sys]] : Nginx, hosting, ...
+- [[Tools]] : Terminal tools, mapping, scrapping, cheat sheets, etc.
 
 Tutos for tout -> [[https://learnxinyminutes.com]]
 
