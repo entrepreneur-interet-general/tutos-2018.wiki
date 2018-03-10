@@ -50,6 +50,7 @@
 - Flask : http://www.idiotinside.com/uploads/2015/02/flask-cheat-sheet.pdf 
 - Flask : https://www.cheatography.com/amicheletti/cheat-sheets/python-flask/ 
 - pandas : https://drive.google.com/file/d/0ByIrJAE4KMTtTUtiVExiUGVkRkE/view 
+- regex : http://www.rexegg.com/regex-quickstart.html
 
 -----
 # CONFS
