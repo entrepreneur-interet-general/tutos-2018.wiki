@@ -6,17 +6,22 @@
 
 - Permet d'installer de nombreux packages utiles et gérer facilement les variables d'environnements sous windows
 
-## Scrapping
-
-- Beautifulsoup4 
-- Selenium
-- Scrapy : 
-
-## Package `pip`
+## Créer des packages `pip`
 
 - How to -> [[https://python-packaging.readthedocs.io/en/latest/index.html]]
 
-# Scientifique
+
+-------
+# SCRAPING
+
+- Beautifulsoup4 : 
+- Selenium : 
+- Scrapy : https://doc.scrapy.org/en/latest/ et https://www.tutorialspoint.com/scrapy/index.htm
+
+
+------
+
+# SCIENTIFIQUE
 
 - Pandas (notamment pour les times series)
 
@@ -70,8 +75,15 @@
 - Chris Albon (pandas mais pas que) : https://chrisalbon.com/
 - http://www.dataschool.io/best-python-pandas-resources/ 
 
-## Dashboard
+## Dashboard / dataviz
+- overview : 
+    - http://pbpython.com/visualization-tools-1.html 
+    - https://blog.modeanalytics.com/python-data-visualization-libraries/
+- bokeh : https://bokeh.pydata.org/en/latest/
+- matplotlib
+- seaborn
+- geoplotlib
 
 -----
 
-# Dash by plotly
+# Dash by plotly : https://plot.ly/products/dash/
