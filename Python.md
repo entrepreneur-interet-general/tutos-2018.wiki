@@ -86,4 +86,4 @@
 
 -----
 
-# Dash by plotly : https://plot.ly/products/dash/
+Dash by plotly : https://plot.ly/products/dash/
