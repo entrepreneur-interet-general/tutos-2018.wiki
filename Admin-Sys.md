@@ -8,3 +8,9 @@
 
 ## NGINX
 - set nginx : https://linode.com/docs/web-servers/nginx/how-to-configure-nginx/
+
+-----
+
+# PACKAGER
+
+## DOCKER 
