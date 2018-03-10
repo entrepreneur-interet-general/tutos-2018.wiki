@@ -1,10 +1,11 @@
-## Style guide
+## STYLE GUIDE
+
  - https://github.com/airbnb/javascript
  - https://www.sitepoint.com/shorthand-javascript-techniques/
 
 -----
 
-## Framework
+## FRAMEWORKS
 
 ### VueJS 
 - https://laracasts.com/
@@ -58,7 +59,7 @@
 - https://www.highcharts.com/ (A été utilisé pour data.afd.fr. Hyper simple à prendre en main)
 
 -----
-## Cartographie 
+## CARTOGRAPHIE 
 
 ### Leaflet.js
 - les + : très simple, libre, utile pour faire des premiers tests, totalement configurable
