@@ -6,14 +6,17 @@
   - Couleurs iTerm
   - Autocomplétion, navigation rapide dans le file system etc
 
-## Edition de code
+------
 
-### Visual Studio Code 
+# Edition de code
+
+### [Visual Studio Code](https://code.visualstudio.com/)
 - Par microsoft mais totalement open source, très léger et configurable
 
 ### Micro 
-
 - édition de texte dans le terminal, support de la souris pour sélectionner etc. raccourcis usuels ctrl+a c b z v etc.
+
+### [Atom](https://atom.io/)
 
 -----
 # Scrapping
