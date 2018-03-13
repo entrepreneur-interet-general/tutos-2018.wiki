@@ -5,7 +5,7 @@
 ### Anaconda
 
 - Permet d'installer de nombreux packages utiles et gérer facilement les variables d'environnements sous windows
-
+/ voir le tuto de Julien Naour "[Comment installer Python (Anaconda)](https://gitlab.com/jnaour/tutoriel-gitlab/blob/master/tutos/INSTALLATION_PYTHON.md)"
 ## Créer des packages `pip`
 
 - How to -> [[https://python-packaging.readthedocs.io/en/latest/index.html]]
