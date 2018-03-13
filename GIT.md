@@ -1,4 +1,4 @@
-#  GIT - GENERAL
+##  GIT - GENERAL
 
 ### tutos de [Julien Naour](https://gitlab.com/jnaour/tutoriel-gitlab/tree/master) : 
 - [Comment s'inscrire sur GitLab](https://gitlab.com/jnaour/tutoriel-gitlab/wikis/inscription-gitlab)
@@ -8,5 +8,5 @@
 
 -------
 
-# RSA KEYS
+## RSA KEYS
 - [Comment ajouter une clef RSA dans GitLab](https://gitlab.com/jnaour/tutoriel-gitlab/blob/master/tutos/AJOUT_CLE_PUB_GITLAB.md)
