@@ -46,6 +46,34 @@ $ systemctl status nginx
 
 < enable nginx at reload >
 $ sudo systemctl enable nginx
+
+< make a nginx conf file for the app >
+$ cd /etc/nginx/sites-available
+$ sudo vim my_app 
+```
+
+< copy this in file >
+```
+?????
+```
+
+```
+< Enable the server configuration we just made by linking it to the sites-enabled directory >
+$ sudo ln -s /etc/nginx/sites-available/my_app /etc/nginx/sites-enabled
+$ sudo service nginx configtest
+$ sudo service nginx restart
+
+< if needed >
+$ sudo systemctl stop nginx
+$ sudo systemctl start nginx
+
+$ sudo systemctl restart nginx
+$ sudo systemctl reload nginx
+
+$ sudo systemctl disable nginx
+
+systemctl status nginx
+
 ```
 
 
