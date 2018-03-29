@@ -24,7 +24,7 @@ $ git remote add origin https://github.com/entrepreneur-interet-general/<your re
 $ git pull origin master
 ```
 
-- INSTALL MONGO DB - [from here](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/) 
+- INSTALL MONGO DB (community edition) - [from here](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/) 
 ```
 $ sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv EA312927
 $ echo "deb http://repo.mongodb.org/apt/ubuntu "$(lsb_release -sc)"/mongodb-org/3.2 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.2.list
