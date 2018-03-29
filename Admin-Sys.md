@@ -32,7 +32,7 @@ $ sudo apt-get update
 $ sudo apt-get install -y mongodb-org
 ```
 
-- RUN MONGODB [from here](https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-ubuntu-16-04)
+- RUN MONGODB - [from here](https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-ubuntu-16-04)
 ```
 < start mongo >
 $ sudo systemctl start mongod
