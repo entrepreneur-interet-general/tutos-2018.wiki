@@ -64,8 +64,10 @@ $ sudo vim my_app
 $ sudo ln -s /etc/nginx/sites-available/my_app /etc/nginx/sites-enabled
 $ sudo service nginx configtest
 $ sudo service nginx restart
+```
 
 < if needed >
+```
 $ sudo systemctl stop nginx
 $ sudo systemctl start nginx
 
@@ -74,11 +76,11 @@ $ sudo systemctl reload nginx
 
 $ sudo systemctl disable nginx
 
-systemctl status nginx
+$ systemctl status nginx
 
 ```
 
-
+-----------
 - INSTALL MONGO DB (community edition) - [from here](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/) 
 ```
 $ sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv EA312927
