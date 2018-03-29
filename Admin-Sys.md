@@ -1,5 +1,5 @@
 
-# DEPLOYER
+# DEPLOYER SON APPLI
 
 ## CONTAINER PROXMOX
 
@@ -80,7 +80,6 @@ $ systemctl status nginx
 
 ```
 
------------
 - INSTALL MONGO DB (community edition) - [from here](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/) 
 ```
 $ sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv EA312927
