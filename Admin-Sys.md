@@ -31,6 +31,24 @@ $ git remote add origin https://github.com/entrepreneur-interet-general/<your re
 $ git pull origin master
 ```
 
+- INSTALL NGINX 
+```
+$ sudo apt-get update
+$ sudo apt-get install nginx
+
+< update firewall >
+$ sudo ufw app list
+$ sudo ufw allow 'Nginx HTTP'
+$ sudo ufw status
+
+< check nginx status >
+$ systemctl status nginx
+
+< enable nginx at reload >
+$ sudo systemctl enable nginx
+```
+
+
 - INSTALL MONGO DB (community edition) - [from here](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/) 
 ```
 $ sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv EA312927
