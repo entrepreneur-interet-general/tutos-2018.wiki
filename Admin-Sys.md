@@ -44,6 +44,7 @@ $ sudo systemctl enable mongod
 ```
 < to check if mongo is running >
 $ sudo systemctl status mongod
+
 < or open a mongo shell >
 $ mongo
 ```
