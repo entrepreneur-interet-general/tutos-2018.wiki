@@ -59,8 +59,8 @@ $ sudo vim my_app
 ... your nginx config here ....
 ```
 
-```
 < Enable the server configuration we just made by linking it to the sites-enabled directory >
+```
 $ sudo ln -s /etc/nginx/sites-available/my_app /etc/nginx/sites-enabled
 $ sudo service nginx configtest
 $ sudo service nginx restart
