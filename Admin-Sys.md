@@ -46,15 +46,17 @@ $ systemctl status nginx
 
 < enable nginx at reload >
 $ sudo systemctl enable nginx
+```
 
-< make a nginx conf file for the app >
+< create a nginx conf file for the app >
+```
 $ cd /etc/nginx/sites-available
 $ sudo vim my_app 
 ```
 
 < copy this in file >
 ```
-?????
+... your nginx config here ....
 ```
 
 ```
