@@ -55,6 +55,26 @@ $ sudo systemctl status mongod
 < or open a mongo shell >
 $ mongo
 ```
+
+- INSTALL PYTHON REQUIREMENTS
+```
+$ sudo apt-get update
+$ sudo apt-get install build-essential libssl-dev libffi-dev python-dev python-psycopg2 python-mysqldb python-setuptools libgnutls-dev libcurl4-gnutls-dev
+```
+
+- INSTALL PIP - [from here](https://www.saltycrane.com/blog/2010/02/how-install-pip-ubuntu/)
+```
+$ sudo apt-get install python-pip
+$ sudo pip install --upgrade pip
+$ pip install --upgrade setuptools
+```
+
+- INSTALL YOUR REQUIREMENTS
+```
+$ cd <your repo folder where is stored requirements.txt >
+$ pip install -r requirements.txt
+```
+
 -------------
 
 ## HEBERGEURS
