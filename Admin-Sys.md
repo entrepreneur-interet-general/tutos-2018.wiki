@@ -56,10 +56,13 @@ $ sudo systemctl status mongod
 $ mongo
 ```
 
-- INSTALL PYTHON REQUIREMENTS
+- INSTALL PYTHON BASIC TOOLS
 ```
 $ sudo apt-get update
-$ sudo apt-get install build-essential libssl-dev libffi-dev python-dev python-psycopg2 python-mysqldb python-setuptools libgnutls-dev libcurl4-gnutls-dev
+$ sudo apt-get install build-essential python-dev python-setuptools python-mysqldb
+
+<here more stuff in case you got those needs fort specific pip libs>
+$ sudo apt-get install libssl-dev libffi-dev python-psycopg2 libgnutls-dev libcurl4-gnutls-dev
 ```
 
 - INSTALL PIP - [from here](https://www.saltycrane.com/blog/2010/02/how-install-pip-ubuntu/)
