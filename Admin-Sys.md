@@ -3,7 +3,9 @@
 
 ## CONTAINER PROXMOX
 - setup de base pour python et mongodb sur un container Ubuntu
->install basic stuff`
+>install basic stuff
+
+`
 $ sudo apt-get update
 $ sudo apt install vim
 `
