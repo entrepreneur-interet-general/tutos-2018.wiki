@@ -3,7 +3,7 @@
 
 ## CONTAINER PROXMOX
 
-#### setup de base 'step-by-step' pour installer python et mongodb sur un container Ubuntu proxmox
+#### setup de base 'step-by-step' pour installer python et mongodb sur un container Ubuntu 16.04 PROXMOX ( voir aussi les [explications de Bastien ici](https://github.com/entrepreneur-interet-general/eig-link/blob/master/serveur.org) et son [screencast](https://vimeo.com/256433385) ) 
 
 - INSTALL BASIC STUFF 
 ```
