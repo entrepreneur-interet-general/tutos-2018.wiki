@@ -2,18 +2,15 @@
 # DEPLOYER
 
 ## CONTAINER PROXMOX
-#### setup de base pour python et mongodb sur un container Ubuntu
+
+#### setup de base 'step-by-step' pour installer python et mongodb sur un container Ubuntu proxmox
+
 - INSTALL BASIC STUFF 
 ```
 $ sudo apt-get update
 $ sudo apt install vim
 ```
-- install basic stuff
-```
-$ sudo apt-get update
-$ sudo apt install vim
-```
-- INSTALL GIT 
+- INSTALL GIT - [from](https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-14-04 ) 
 ```
 $ sudo apt-get update
 $ sudo apt-get install git
@@ -24,8 +21,29 @@ $ mkdir my_app
 $ cd my_app
 $ git init . 
 $ git remote add origin https://github.com/entrepreneur-interet-general/<your repo eig>.git
+$ git pull origin master
 ```
 
+- INSTALL MONGO DB - [from](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/) 
+```
+$ sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv EA312927
+$ echo "deb http://repo.mongodb.org/apt/ubuntu "$(lsb_release -sc)"/mongodb-org/3.2 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.2.list
+$ sudo apt-get update
+$ sudo apt-get install -y mongodb-org
+
+< start mongo >
+$ sudo systemctl start mongod
+
+< enable automatically starting MongoDB when the system starts >
+$ sudo systemctl enable mongod
+```
+
+```
+< to check if mongo is running >
+$ sudo systemctl status mongod
+< or open a mongo shell >
+$ mongo
+```
 -------------
 
 ## HEBERGEURS
