@@ -10,12 +10,12 @@
 $ sudo apt-get update
 $ sudo apt install vim
 ```
-- INSTALL GIT - [from](https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-14-04 ) 
+- INSTALL GIT - [from here](https://www.digitalocean.com/community/tutorials/how-to-install-git-on-ubuntu-14-04 ) 
 ```
 $ sudo apt-get update
 $ sudo apt-get install git
 
-< create a dir for the app >
+< create a dir for the app and pull code >
 $ cd ~
 $ mkdir my_app
 $ cd my_app
@@ -24,7 +24,7 @@ $ git remote add origin https://github.com/entrepreneur-interet-general/<your re
 $ git pull origin master
 ```
 
-- INSTALL MONGO DB - [from](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/) 
+- INSTALL MONGO DB - [from here](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/) 
 ```
 $ sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv EA312927
 $ echo "deb http://repo.mongodb.org/apt/ubuntu "$(lsb_release -sc)"/mongodb-org/3.2 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.2.list
