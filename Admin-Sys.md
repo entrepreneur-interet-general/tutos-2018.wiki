@@ -132,20 +132,16 @@ $ mongo
 ```
 sudo apt-get install ufw
 sudo ufw status
-```
+
 < Using IPv6 with UFW >
-```sudo vim /etc/default/ufw```
-```
+sudo vim /etc/default/ufw
 IPV6=yes
-```
+
 < set default >
-```
 sudo ufw default deny incoming
 sudo ufw default allow outgoing
-```
 
 < allow ports >
-```
 sudo ufw allow OpenSSH
 sudo ufw allow ssh
 sudo ufw allow ftp
@@ -153,29 +149,21 @@ sudo ufw allow www
 sudo ufw allow 80
 sudo ufw allow 8000
 sudo ufw allow 8001
-```
 
 < if you want to access to mongodb from ext >
-```sudo ufw allow 27017 ```
+sudo ufw allow 27017
+
 < if you want to access to mongodb from specific Ops >
-```
 sudo ufw allow from XXX.XXX.X.XXX proto udp to any port 27017
- ```
+
 < if you want to allow some specific port range >
-```
 sudo ufw allow 8000:8010/tcp
-```
 < if you want to allow some specific address >
-```
 sudo ufw allow from XXX.XXX.X.XXX
-```
 
 < check which apps are allowed >
-```
 sudo ufw app list
-```
 < enable UFW >
-```
 sudo ufw enable
 sudo ufw status
 ```
