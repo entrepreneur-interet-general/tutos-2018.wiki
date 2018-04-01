@@ -1,7 +1,7 @@
 
 # DEPLOYER SON APPLI
 
-## CONTAINER PROXMOX
+## UBUNTU - PYTHON APP
 
 #### setup de base 'step-by-step' pour installer python et mongodb sur un container LXC Ubuntu 16.04 PROXMOX ( voir aussi les [explications de Bastien ici](https://github.com/entrepreneur-interet-general/eig-link/blob/master/serveur.org) et son [screencast](https://vimeo.com/256433385) ) 
 
