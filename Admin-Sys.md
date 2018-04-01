@@ -140,6 +140,7 @@ $ sudo apt-get install supervisor
 $ sudo vim /etc/supervisor/conf.d/my_app.conf 
 ```
 < add those lines >
+```
 [group:tornadoes]
 programs=my_program_1, my_program_2
 
