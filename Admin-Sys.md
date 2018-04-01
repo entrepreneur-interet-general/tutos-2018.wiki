@@ -142,10 +142,20 @@ $ sudo vim /etc/supervisor/conf.d/my_app.conf
 < add those lines >
 ```
 [group:tornadoes]
-programs=my_program_1, my_program_2
+programs=my_program_8000, my_program_8001
 
 [program:my_program_1]
-command=python main.py
+command=python main.py --port:8000
+directory=/home/user_name/my_app/my_main_py_folder
+user=user_name
+autostart=true
+autorestart=true
+redirect_stderr=true
+stdout_logfile=/var/log/tornado.log
+loglevel=info
+
+[program:my_program_8001]
+command=python main.py --port:8001
 directory=/home/user_name/my_app/my_main_py_folder
 user=user_name
 autostart=true
