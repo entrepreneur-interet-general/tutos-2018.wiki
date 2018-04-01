@@ -129,6 +129,32 @@ $ cd <your repo folder where is stored requirements.txt >
 $ pip install -r requirements.txt
 ```
 
+- INSTALL SUPERVISOR (daemonize 
+```
+$ sudo apt-get update
+$ sudo apt-get install supervisor
+```
+
+< create your supervisor conf file >
+```
+$ sudo vim /etc/supervisor/conf.d/my_app.conf 
+```
+< add those lines >
+[group:tornadoes]
+programs=my_program_1, my_program_2
+
+[program:my_program_1]
+command=python main.py
+directory=/home/user_name/my_app/my_main_py_folder
+user=user_name
+autostart=true
+autorestart=true
+redirect_stderr=true
+stdout_logfile=/var/log/tornado.log
+loglevel=info
+```
+
+
 -------------
 
 ## HEBERGEURS
