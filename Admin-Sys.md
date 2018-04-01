@@ -56,7 +56,27 @@ $ sudo vim my_app
 
 < copy this in file >
 ```
-... your nginx config here ....
+# Enumerate all the Tornado servers here
+upstream frontends {
+		server YOUR_SERVER_IP_HERE:8000;
+		server YOUR_SERVER_IP_HERE:8001;
+}
+server {
+		listen YOUR_SERVER_IP_HERE:8000;
+		server_name http://YOUR_DOMAIN_NAME_HERE;
+		location / {
+				try_files $uri @tornado;
+		}
+
+		location @tornado {
+				proxy_pass_header Server;
+				proxy_set_header Host $http_host;
+				proxy_redirect off;
+				proxy_set_header X-Real-IP $remote_addr;
+				proxy_set_header X-Scheme $scheme;
+				proxy_pass http://frontends;
+		}
+}
 ```
 
 < Enable the server configuration we just made by linking it to the sites-enabled directory >
