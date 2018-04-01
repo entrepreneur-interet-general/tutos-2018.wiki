@@ -128,7 +128,7 @@ $ mongo
 ```
 
 
-- SETUP FIREWALL
+- SETUP FIREWALL - [from here](https://www.digitalocean.com/community/tutorials/how-to-setup-a-firewall-with-ufw-on-an-ubuntu-and-debian-cloud-server)
 ```
 sudo apt-get install ufw
 sudo ufw status
