@@ -126,6 +126,21 @@ $ sudo systemctl status mongod
 $ mongo
 ```
 
+- IF YOU NEED TO CONNECT TO DISTANT MONGODB FROM OUTSIDE
+```
+< allow port 27017 to your IP only >
+sudo ufw allow from you_IP_adress_here/32 to any port 27017
+
+< in server change bindIp 0.0.0.0 instead of 127.0.0.1 >
+sudo vim /etc/mongod.conf
+>>>
+# network interfaces
+net:
+  port: 27017
+  bindIp: 0.0.0.0 
+
+sudo systemctl restart mongod
+```
 
 - SETUP FIREWALL - [from here](https://www.digitalocean.com/community/tutorials/how-to-setup-a-firewall-with-ufw-on-an-ubuntu-and-debian-cloud-server)
 ```
