@@ -66,6 +66,10 @@ server {
 		location / {
 				try_files $uri @tornado;
 		}
+                
+                # increase allowed header size to accept large URI in the case of an API/GET 
+                client_header_buffer_size 128k ;
+	        large_client_header_buffers 4 128k;
 
 		location @tornado {
 				proxy_pass_header Server;
