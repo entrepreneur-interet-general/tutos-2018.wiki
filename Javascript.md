@@ -11,7 +11,7 @@
 - https://laracasts.com/
 - https://laracasts.com/series/learn-vue-2-step-by-step
 - https://github.com/vuejs/awesome-vue#youtube-channels
-
+- https://www.youtube.com/watch?v=5LYrN_cAJoA
 ### Meteor (fullstack framework)
  
 - https://github.com/Urigo/awesome-meteor (liste de ressources)
