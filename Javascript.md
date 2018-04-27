@@ -10,6 +10,7 @@
 ### VueJS 
 - https://laracasts.com/
 - https://laracasts.com/series/learn-vue-2-step-by-step
+- https://github.com/vuejs/awesome-vue#youtube-channels
 
 ### Meteor (fullstack framework)
  
