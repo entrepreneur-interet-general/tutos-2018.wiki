@@ -59,7 +59,7 @@
 - prettyprinted / channel general : https://www.youtube.com/channel/UC-QDfvrRIDB6F0bIO4I4HkQ/videos ou https://prettyprinted.com/
 - prettyprinted / API RESTPLUS : https://www.youtube.com/watch?v=yh-28ksEXwY 
 - FLASK RESTPLUS : https://flask-restplus.readthedocs.io/en/stable/example.html
-- prettyprinted / JWT (Json Web Tokens) :  
+- prettyprinted / JWT (Json Web Tokens) : https://www.youtube.com/watch?v=tfKatqbZicA
 - prettyprinted / Flask-Login : https://www.youtube.com/watch?v=2dEM-s3mRLE 
 
 ### DJANGO : 
