@@ -19,3 +19,6 @@ Tutorials on some EIG's personal pages :
 - Guillaume Lancrenon : [https://guillim.github.io/](https://guillim.github.io/)
 - Victor Schmidt : [https://vict0rsch.github.io/](https://vict0rsch.github.io/)
 - Frédéric Bardolle : [https://medium.com/@seiteta](https://medium.com/@seiteta)
+
+-----
+all EIG repos : [contacts EIG](https://github.com/entrepreneur-interet-general/eig-link/blob/master/contacts.org)
