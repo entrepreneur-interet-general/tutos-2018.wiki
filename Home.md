@@ -14,11 +14,12 @@ Tutos for tout -> [[https://learnxinyminutes.com]]
 ARCHIVE : here is the upstream [pad](https://bimestriel.framapad.org/p/tutoseig2018).
 
 -----
-Tutorials on some EIG's personal pages :
+Tutorials on some EIG's personal or project pages :
 
-- Guillaume Lancrenon : [https://guillim.github.io/](https://guillim.github.io/)
-- Victor Schmidt : [https://vict0rsch.github.io/](https://vict0rsch.github.io/)
-- Frédéric Bardolle : [https://medium.com/@seiteta](https://medium.com/@seiteta)
+- Guillaume Lancrenon : https://guillim.github.io/
+- Victor Schmidt : https://vict0rsch.github.io/
+- Frédéric Bardolle : https://medium.com/@seiteta
+- Julien Naour : https://gitlab.com/DREES/tutoriels/tree/master/tutos
 
 -----
 all EIG repos : [contacts EIG](https://github.com/entrepreneur-interet-general/eig-link/blob/master/contacts.org)
