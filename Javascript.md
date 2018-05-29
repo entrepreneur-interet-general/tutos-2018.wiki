@@ -8,6 +8,7 @@
 ## FRAMEWORKS
 
 ### VueJS 
+- http://stackabuse.com/single-page-apps-with-vue-js-and-flask-setting-up-vue-js/
 - https://laracasts.com/
 - https://laracasts.com/series/learn-vue-2-step-by-step
 - https://github.com/vuejs/awesome-vue#youtube-channels
